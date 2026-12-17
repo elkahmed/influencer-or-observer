@@ -1,0 +1,18 @@
+# Kaggle competition data (not redistributable)
+data/
+*.jsonl
+*.zip
+
+# Files produced by the notebook (checkpoints, probabilities, submissions)
+*.pt
+*.npy
+*.joblib
+submission_*.csv
+test_probs_*.csv
+oof_*
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
